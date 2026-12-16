@@ -21,7 +21,7 @@
 👨‍💻 About Me
 👋 Hi, I'm Aakash Chouhan.
 🤖 Interested in Data Science, Artificial Intelligence, and Machine Learning.
-🐍 Learning and working with Python and C++.
+🐍 Learning and working with Python .
 📊 Exploring data analysis, visualization, and machine learning libraries.
 📓 Interested in using Jupyter Notebook for Python experimentation.
 🌱 Always learning, practicing, and building my technical skills.
