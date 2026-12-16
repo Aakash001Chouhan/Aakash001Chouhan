@@ -18,20 +18,19 @@
 </a>
 </p>
 
-👨‍💻 About Me
-👋 Hi, I'm Aakash Chouhan.
-🤖 Interested in Data Science, Artificial Intelligence, and Machine Learning.
-🐍 Learning and working with Python .
-📊 Exploring data analysis, visualization, and machine learning libraries.
-📓 Interested in using Jupyter Notebook for Python experimentation.
-🌱 Always learning, practicing, and building my technical skills.
-🚀 My goal is to develop practical AI and ML projects.
-🛠️ Tech Stack & Tools
+👨‍💻 About Me <br>
+👋 Hi, I'm Aakash Chouhan. <br>
+🤖 Interested in Data Science, Artificial Intelligence, and Machine Learning. <br>
+🐍 Learning and working with Python . <br>
+📊 Exploring data analysis, visualization, and machine learning libraries. <br>
+📓 Interested in using Jupyter Notebook for Python experimentation. <br>
+🌱 Always learning, practicing, and building my technical skills. <br>
+🚀 My goal is to develop practical AI and ML projects. <br>
+🛠️ Tech Stack & Tools<br>
 💻 Programming Languages
 
 <p>
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
 </p>
 
 📓 Python & Data Science Environment
